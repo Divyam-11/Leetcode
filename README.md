@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0002-add-two-numbers](https://github.com/Divyam-11/Leetcode/tree/master/0002-add-two-numbers) |
 | [0224-basic-calculator](https://github.com/Divyam-11/Leetcode/tree/master/0224-basic-calculator) |
+| [0319-bulb-switcher](https://github.com/Divyam-11/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Divyam-11/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Divyam-11/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Divyam-11/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -344,4 +345,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Divyam-11/Leetcode/tree/master/0486-predict-the-winner) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Divyam-11/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
